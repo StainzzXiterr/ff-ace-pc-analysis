@@ -1,17 +1,41 @@
 # libanogs.so — Exported API Surface
 
 Source of truth: `analysis/libanogs/IDENTITY.txt` (md5 `9c191a8d3e38e8e49245db0529411378`, size 3,973,352).
-Address convention: Ghidra address = ELF virtual address + `0x10000` (executable segment is mapped at `0x10000` in Ghidra). RVA is the value in `.dynsym`.
+Address convention: Ghidra address = ELF virtual address + `0x10000` (the executable segment is mapped at `0x10000` in my Ghidra project). RVA is the value in `.dynsym`.
 
-## Summary
+## What this note proves
 
-The current `libanogs.so` exports 21 defined dynamic symbols: 20 `AnoSDK*` entry points plus `JNI_OnLoad`. This is the same export count as Lixense's OB54 build. The surface splits into boot/configuration (`AnoSDKInit`, `AnoSDKInitEx`, `AnoSDKSetUserInfo*`, `AnoSDKRegistInfoListener`), lifecycle (`AnoSDKOnPause`, `AnoSDKOnResume`, `AnoSDKFree`), reporting (`AnoSDKGetReportData*`, `AnoSDKDelReportData*`), input/auth (`AnoSDKOnRecvData`, `AnoSDKOnRecvSignature`, `AnoSDKIoctl`, `AnoSDKIoctlOld`), and miscellaneous (`AnoSDKForExport`).
+The shipped `libanogs.so` exports 21 defined dynamic symbols: 20 `AnoSDK*` entry points plus `JNI_OnLoad`. That is the same export count as Lixense's OB54 build. The surface splits into boot/configuration (`AnoSDKInit`, `AnoSDKInitEx`, `AnoSDKSetUserInfo*`, `AnoSDKRegistInfoListener`), lifecycle (`AnoSDKOnPause`, `AnoSDKOnResume`, `AnoSDKFree`), reporting (`AnoSDKGetReportData*`, `AnoSDKDelReportData*`), input/auth (`AnoSDKOnRecvData`, `AnoSDKOnRecvSignature`, `AnoSDKIoctl`, `AnoSDKIoctlOld`), and miscellaneous (`AnoSDKForExport`). The export table is intact, and report extraction and signature intake are explicit exported functions rather than hidden internals.
 
-## Evidence — ELF dynamic exports (21)
+## Worked example — `AnoSDKGetReportData` returns the report buffer through a flattened branch
+
+`AnoSDKGetReportData` is the export the game calls to obtain a report buffer; it sits at Ghidra `0x000f8b4a` (RVA `0xe8b4a`). Its body is control-flow flattened, so the live branch is hidden behind a state comparison. Four decompiled lines from `analysis/evidence/libanogs/anogs_exports_decomp.txt`:
+
+```c
+if (iStack_5c == 0x6ba4f2d) {
+  FUN_0037570c(1,4);
+  ...
+}
+```
+
+Line 1 tests whether the flattening state variable `iStack_5c` equals the key `0x6ba4f2d`, which is how the decompiler represents a real control-flow edge. Line 2 calls the state/event reporter `FUN_0037570c(1,4)` on that edge. Line 3 is the omitted body of that branch in the excerpt. Line 4 closes the branch. In plain English: when the flattened state machine reaches the report-extraction state, it records state event `(1, 4)`; the other live branch calls `FUN_000e6ac0()` and returns its value. The flattened state variable also takes constants such as `-0x203554ae` and `0x3a702cf2`, and the arithmetic identity checks around it are opaque predicates rather than business logic.
+
+## Findings
+
+| Finding | One-sentence lead-in | Evidence |
+|---|---|---|
+| 21 defined dynamic exports | The export boundary keeps the same 21-symbol shape as the mobile build. | `analysis/evidence/libanogs/anogs_dynsym.txt`; full table below. |
+| Boot and configuration exports are present | The boot gate is an explicit export, not an internal constructor. | `AnoSDKInit` RVA `0xe6e05`; `AnoSDKInitEx` RVA `0xe70b9`; see `02_init_flow.md`. |
+| Report extraction is exported | The game-facing report API is a named export rather than a hidden callback. | `AnoSDKGetReportData` Ghidra `0x000f8b4a`, RVA `0xe8b4a`; `AnoSDKGetReportData2/3/4` listed below. |
+| Signature intake is exported | Certificate/signature bytes enter through a dedicated exported function. | `AnoSDKOnRecvSignature` Ghidra `0x000fc996`, RVA `0xec996`; forwards to `FUN_000f0d0c` and returns the result minus `0x785b`. |
+| Java bridge export exists | `JNI_OnLoad` is exported for the Java layer, and a plaintext package fragment is present. | `JNI_OnLoad` Ghidra `0x000fee94`; `com.ace.gamesafe4` at VA `0x660d6`; `JNI_OnLoad` string at `0x64bbe`. |
+| Helpers resolve class/method lookups | The JNI bridge goes through helper thunks instead of direct literal lookups. | `FUN_001bb09c`, `FUN_001bb238`, `FUN_001bb910`, `FUN_001bb95c`, `FUN_001bbabc`; calls `FUN_001011b0()` before the original load path. |
+
+### Evidence — ELF dynamic exports (21)
 
 From `analysis/evidence/libanogs/anogs_dynsym.txt` (parsed from `.dynsym`, stripped ELF):
 
-| # | Symbol | RVA | Size | Notes |
+| # | Symbol | RVA | Size | What it does |
 |---|---|---|---|---|
 | 1 | `AnoSDKInit` | `0xe6e05` | 692 | Boot entry; see `02_init_flow.md` |
 | 2 | `AnoSDKInitEx` | `0xe70b9` | 2036 | Extended boot entry |
@@ -35,46 +59,22 @@ From `analysis/evidence/libanogs/anogs_dynsym.txt` (parsed from `.dynsym`, strip
 | 20 | `AnoSDKForExport` | `0xecf4d` | 70 | Thin export |
 | 21 | `JNI_OnLoad` | `0xeee95` | 364 | Java bridge registration |
 
-## Ghidra decompile excerpts
+### Additional decompile context
 
-`AnoSDKGetReportData` at Ghidra `0x000f8b4a` (RVA `0xe8b4a`) is control-flow flattened; the live branches call `FUN_0037570c(1,4)` and `FUN_000e6ac0()`, then return the latter's value. The flattened state variable `iStack_5c` takes constants such as `0x6ba4f2d`, `-0x203554ae` and `0x3a702cf2`; arithmetic identity checks are used as opaque predicates.
-
-```c
-/* Ghidra: analysis/evidence/libanogs/anogs_exports_decomp.txt */
-FUNCTION G=000f8b4a RVA=0xe8b4a AnoSDKGetReportData
-  ...
-  if (iStack_5c == 0x6ba4f2d) {
-    FUN_0037570c(1,4);
-    ...
-  }
-  ...
-  if (iStack_5c == -0x6fdff5ef) {
-    uStack_2c = FUN_000e6ac0();
-    ...
-  }
-```
-
-`AnoSDKOnRecvSignature` at Ghidra `0x000fc996` (RVA `0xec996`) is a wrapper over `FUN_000f0d0c` and returns the result minus `0x785b`:
+`AnoSDKOnRecvSignature` at Ghidra `0x000fc996` (RVA `0xec996`) is a thin wrapper over `FUN_000f0d0c`, and the call passes the four arguments through before returning the result offset by `-0x785b`:
 
 ```c
 int AnoSDKOnRecvSignature
               (undefined4 param_1,undefined4 param_2,undefined4 param_3,undefined4 param_4)
-  ...
   iVar3 = FUN_000f0d0c(local_58,uStack_54,uStack_50,uStack_4c);
   return iVar3 + -0x785b;
 ```
 
 `JNI_OnLoad` at Ghidra `0x000fee94` retrieves `JNIEnv*` through `(*env)->GetEnv`-style vtable calls, resolves class/method lookups through helper thunks (`FUN_001bb09c`, `FUN_001bb238`, `FUN_001bb910`, `FUN_001bb95c`, `FUN_001bbabc`), and calls `FUN_001011b0()` before invoking the original load path. The plaintext Java-package fragment `com.ace.gamesafe4` is present in `.rodata` (`libanogs_strings.tsv`, VA `0x660d6`) and `JNI_OnLoad` exists as a plaintext symbol name at `0x64bbe`.
 
-## What this proves
+## What this note does not prove
 
-- The exported boundary is intact and matches the mobile build's 21-symbol shape.
-- Report extraction and signature intake are explicit exported functions, not hidden internals.
-- The boot path (`AnoSDKInit`) is the single documented entry that arms the rest of the library (`02_init_flow.md`).
-
-## What this does not prove
-
-- Which of the 20 `AnoSDK*` exports the PC emulator build's Java layer actually calls, or in what order. That needs a runtime log (`AnoSDKInit` entry/exit), which was not captured.
+- Which of the 20 `AnoSDK*` exports the PC emulator build's Java layer actually calls, or in what order. That needs a runtime log (`AnoSDKInit` entry/exit), which I did not capture.
 - The exact `JNINativeMethod` table contents. The registration helper is control-flow flattened and its class/method strings are resolved at runtime.
 
 ## Reproduce

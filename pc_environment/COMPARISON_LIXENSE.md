@@ -50,7 +50,7 @@ The current `libanort.so` table values: `g_acf_array` 216 bytes (was 212 in the 
 | Raw byte-pattern candidates (this build, section-restricted) | n/a | `libanogs`: 135 Thumb halfwords / 2 ARM words. `libanort`: 111 Thumb / 53 ARM. **Not** syscall counts |
 | libc `syscall()` calls in `libanogs` | not cited as primary | 9 call instructions in 5 functions (`FUN_002cdd78` holds 4) |
 
-The 114 vs 109/2 difference is real and is reported as a delta, not reconciled. Our raw scan counts cannot be compared to Lixense's 114 because Lixense counted executed ARM-mode SVC instruction sites in their binary, not raw halfword candidates.
+The 114 vs 109/2 difference is real and is reported as a delta, not reconciled. My raw scan counts cannot be compared to Lixense's 114 because Lixense counted executed ARM-mode SVC instruction sites in their binary, not raw halfword candidates.
 
 ## 5. Detector / finding comparison
 
@@ -97,6 +97,6 @@ The 114 vs 109/2 difference is real and is reported as a delta, not reconciled. 
 |---|---|---|
 | `libanogs.so` code | `.text` matches stale local copy; export count 21; `AnoSDKInit` → `FUN_000ed960` → `FUN_000ebc9c` chain; kill at RVA `0xdc146`; CRC dispatcher at `0x23267c` → `0x231b44`; reason vocabulary; `AnoSDKOnRecvSignature` → `0xe0d0c`; `CertMD5`; 67-entry init_array | md5 vs Lixense; `.data` 259-byte delta vs stale local; SVC count (2 vs Lixense's cited raw-bank count); decoder reconstruction not reproduced |
 | `libanort.so` | guard role; `kill(getpid(),9)` self-kill shape; raw SVC bank concept; `tp_syscall_imp` export; `unwind_xx_*` exports; `g_acf_array` / `g_aco_array` | md5, size (+172,288 vs both Lixense and the stale local build); exports 35 vs 6; address mapping for checksum VM / self-kill / scanners not matched; indexed string layer not decoded |
-| Analysis method | static, address + excerpt + repro | Ghidra 12.2 headless vs Lixense IDA Pro Hex-Rays; our tool wrappers ship in `../tools/`, not IDA scripts |
+| Analysis method | static, address + excerpt + repro | Ghidra 12.2 headless vs Lixense IDA Pro Hex-Rays; my tool wrappers ship in `../tools/`, not IDA scripts |
 
 The honest headline: **the outward-facing library (`libanogs.so`) is the same code family as the mobile build and the previous local build; the guard library (`libanort.so`) changed materially in the current PC build.** The four proven causes are statically present. The exact numeric counters from Lixense (114 SVC, 561 VM calls, 92 decoder variants) are not reproduced in this pass and are not claimed.
