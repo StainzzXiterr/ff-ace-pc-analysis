@@ -1,0 +1,29 @@
+# Never commit game binaries, APKs, or reverse-engineering databases.
+*.so
+*.apk
+*.apks
+*.xapk
+*.obb
+*.dex
+*.i64
+*.idb
+*.gpr
+*.rep
+*.gzf
+*.prg
+*.lock
+ghidra_proj/
+out_anogs/
+out_anort/
+ghidra/
+libs/
+apk/
+lixense/
+
+# Local scratch
+*.log
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+.venv/

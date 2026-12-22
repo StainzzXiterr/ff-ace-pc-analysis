@@ -1,0 +1,32 @@
+libanogs.so — current PC-emulator Free Fire build
+
+Package:      com.dts.freefireth
+versionName:  1.135.1
+versionCode:  2019121489
+Build string: XCLOUD_VERSION_ACE_7.7.50.28931
+ABI:          armeabi-v7a (32-bit ARM, Thumb-2)
+Source path on device: /data/app/com.dts.freefireth-1/base.apk (and split_config.armeabi_v7a.apk)
+Extraction:   live rooted BlueStacks CN emulator
+
+File:
+  name:   libanogs.so
+  size:   3973352 bytes
+  md5:    9c191a8d3e38e8e49245db0529411378
+  sha1:   6153e82ec89607511aa3a15190f20577db8179c3
+  sha256: fc22236ad446a5c2397f452ccea3c248822a77a5e8bc66e7f05fbd733e63b1f7
+
+Comparisons:
+  Lixense build : md5 2810a5336fe644240a8d23885c7c5de4, size 3973352 (FF OB54 v1.126.1) — NOT a match
+  stale local   : md5 9647b8b5206abf22f5f797b3fc26df3f — differs from current in 259 bytes, all in .data
+                  ranges: 0x39ee28-0x39ee2b, 0x39f150-0x39f1df, 0x39f1e1-0x39f24f
+                  code is byte-identical, so the saved Ghidra project analysed for the
+                  stale copy applies to this build's .text (Ghidra base 0x10000).
+
+ELF:
+  28 sections, stripped (dynsym only)
+  .text    VA 0x0d55e0  size 0x2c3484
+  .rodata  VA 0x05f0f0  size 0x0764ec
+  .data    VA 0x3a6e00  file off 0x39ee00  size 0x2ad38
+  defined dynamic exports: 21
+
+No .so file is committed to this repository.

@@ -1,0 +1,37 @@
+libanort.so — current PC-emulator Free Fire build
+
+Package:      com.dts.freefireth
+versionName:  1.135.1
+versionCode:  2019121489
+Build string: XCLOUD_VERSION_ACE_7.7.50.28931
+ABI:          armeabi-v7a (32-bit ARM, Thumb-2)
+Source path on device: /data/app/com.dts.freefireth-1/base.apk (and split_config.armeabi_v7a.apk)
+Extraction:   live rooted BlueStacks CN emulator
+
+File:
+  name:   libanort.so
+  size:   1579092 bytes
+  md5:    38c25224cae58ea54a7f6f3fee53a7f5
+  sha1:   2798e95a383a254a6d4b823e15a47a2e4319d4da
+  sha256: 1d8d78ea8e00df29c20eaff23099a9c0d3f7d51f19be896453c07c4a0552f51e
+
+Comparisons:
+  Lixense build : md5 45cdcf19a674fc7336bb5c560e13f11a, size 1406804 (FF OB54 v1.126.1) — NOT a match
+  stale local   : md5 1462d4ec1435f23a19ae71f95de300b2 — a different build;
+                  1,579,092 bytes vs 1,406,804 bytes, heavily divergent (1.36 MB differing)
+  old build had 6 defined exports; this build has 35.
+
+ELF:
+  29 sections, stripped (dynsym only)
+  .text    VA 0x00f490  size 0x12ac30
+  .rodata  VA 0x144698  size 0x03cad0
+  .data    VA 0x181200  file off 0x179200  size 0x7f44
+  .bss     VA 0x189148  file off 0x181144  size 0x3b74
+  defined dynamic exports: 35
+  imported kill, ptrace, getpid, fork, execv, _exit, dlopen, dlsym, dladdr,
+  fopen, fread, fstat, access, stat, readlink, socket, connect, sendto,
+  mmap, mprotect, munmap, prctl, pthread_create, sigaction, cacheflush,
+  __system_property_get.
+
+Ghidra project: ace_anort, base 0x10000, 2469 function symbols.
+No .so file is committed to this repository.

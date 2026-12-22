@@ -1,0 +1,188 @@
+UNDEF  _ZdaPv
+UNDEF  _ZdlPv
+UNDEF  _Znaj
+UNDEF  _Znwj
+UNDEF  __FD_ISSET_chk
+UNDEF  __FD_SET_chk
+UNDEF  __aeabi_memclr
+UNDEF  __aeabi_memclr4
+UNDEF  __aeabi_memclr8
+UNDEF  __aeabi_memcpy
+UNDEF  __aeabi_memcpy4
+UNDEF  __aeabi_memcpy8
+UNDEF  __aeabi_memmove
+UNDEF  __aeabi_memset
+UNDEF  __aeabi_memset8
+UNDEF  __cxa_atexit
+UNDEF  __cxa_finalize
+UNDEF  __cxa_guard_acquire
+UNDEF  __cxa_guard_release
+UNDEF  __cxa_pure_virtual
+UNDEF  __errno
+UNDEF  __memcpy_chk
+UNDEF  __open_2
+UNDEF  __openat_2
+UNDEF  __read_chk
+UNDEF  __strchr_chk
+UNDEF  __strcpy_chk
+UNDEF  __strlen_chk
+UNDEF  __vsnprintf_chk
+UNDEF  __vsprintf_chk
+UNDEF  _exit
+UNDEF  accept
+UNDEF  access
+UNDEF  atoi
+UNDEF  atol
+UNDEF  atoll
+UNDEF  bind
+UNDEF  cacheflush
+UNDEF  calloc
+UNDEF  close
+UNDEF  closedir
+UNDEF  connect
+UNDEF  dirfd
+UNDEF  dladdr
+UNDEF  dlclose
+UNDEF  dlopen
+UNDEF  dlsym
+UNDEF  execv
+UNDEF  fclose
+UNDEF  feof
+UNDEF  ferror
+UNDEF  fflush
+UNDEF  fgets
+UNDEF  fileno
+UNDEF  fopen
+UNDEF  fork
+UNDEF  fprintf
+UNDEF  fputc
+UNDEF  fputs
+UNDEF  fread
+UNDEF  free
+UNDEF  freeaddrinfo
+UNDEF  fseek
+UNDEF  fstat
+UNDEF  fstatat
+UNDEF  ftell
+UNDEF  fwrite
+UNDEF  getaddrinfo
+UNDEF  getcwd
+UNDEF  getpagesize
+UNDEF  getpid
+UNDEF  gettid
+UNDEF  gettimeofday
+UNDEF  getuid
+UNDEF  inet_ntop
+UNDEF  inet_pton
+UNDEF  kill
+UNDEF  listen
+UNDEF  localtime
+UNDEF  lseek
+UNDEF  madvise
+UNDEF  malloc
+UNDEF  memcmp
+UNDEF  mkdir
+UNDEF  mktime
+UNDEF  mmap
+UNDEF  mprotect
+UNDEF  munmap
+UNDEF  nice
+UNDEF  open
+UNDEF  opendir
+UNDEF  pow
+UNDEF  prctl
+UNDEF  pread
+UNDEF  pthread_attr_destroy
+UNDEF  pthread_attr_init
+UNDEF  pthread_attr_setdetachstate
+UNDEF  pthread_attr_setstacksize
+UNDEF  pthread_create
+UNDEF  pthread_mutex_destroy
+UNDEF  pthread_mutex_init
+UNDEF  pthread_mutex_lock
+UNDEF  pthread_mutex_unlock
+UNDEF  pthread_once
+UNDEF  ptrace
+UNDEF  rand
+UNDEF  random
+UNDEF  readdir
+UNDEF  readlink
+UNDEF  realloc
+UNDEF  recv
+UNDEF  recvfrom
+UNDEF  remove
+UNDEF  rename
+UNDEF  rmdir
+UNDEF  select
+UNDEF  sem_init
+UNDEF  sem_post
+UNDEF  sem_timedwait
+UNDEF  sem_wait
+UNDEF  send
+UNDEF  sendto
+UNDEF  setsockopt
+UNDEF  settimeofday
+UNDEF  sigaction
+UNDEF  sigemptyset
+UNDEF  sleep
+UNDEF  socket
+UNDEF  srand
+UNDEF  sscanf
+UNDEF  stat
+UNDEF  strcasestr
+UNDEF  strchr
+UNDEF  strcmp
+UNDEF  strcspn
+UNDEF  strdup
+UNDEF  strerror
+UNDEF  strlen
+UNDEF  strncmp
+UNDEF  strncpy
+UNDEF  strrchr
+UNDEF  strspn
+UNDEF  strstr
+UNDEF  strtok_r
+UNDEF  strtoll
+UNDEF  strtoull
+UNDEF  symlink
+UNDEF  sysconf
+UNDEF  time
+UNDEF  unlink
+UNDEF  usleep
+UNDEF  waitpid
+UNDEF  write
+DEF 0xfb49       1128 type=2 bind=1 JNI_OnLoad
+DEF 0x85f61        30 type=2 bind=1 ___cxa
+DEF 0x85f81        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub0
+DEF 0x862bd        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub1
+DEF 0x86365        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub2
+DEF 0x86681        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub3
+DEF 0x86e7d        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub4
+DEF 0x87679        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub5
+DEF 0x87975        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub6
+DEF 0x87cb1        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub7
+DEF 0x88199        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub8
+DEF 0x884e1        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub9
+DEF 0x889bd        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub10
+DEF 0x88a79        96 type=2 bind=1 ELF_HOOK_BRIDGE_stub11
+DEF 0x8add1        66 type=2 bind=1 xx0
+DEF 0x8bc35        66 type=2 bind=1 xx1
+DEF 0x8ca99        66 type=2 bind=1 xx2
+DEF 0x8d8fd        66 type=2 bind=1 xx3
+DEF 0x8e761        66 type=2 bind=1 xx4
+DEF 0x8f5c5        66 type=2 bind=1 xx5
+DEF 0x90429        66 type=2 bind=1 xx6
+DEF 0x9128d        66 type=2 bind=1 xx7
+DEF 0x920f1        66 type=2 bind=1 xx8
+DEF 0x92f55        66 type=2 bind=1 xx9
+DEF 0x93db9        66 type=2 bind=1 xxa
+DEF 0x94c1d        66 type=2 bind=1 xxb
+DEF 0x95a81        66 type=2 bind=1 xxc
+DEF 0x968e5        66 type=2 bind=1 xxd
+DEF 0x97749        66 type=2 bind=1 xxe
+DEF 0x985ad        66 type=2 bind=1 xxf
+DEF 0xb0733       652 type=2 bind=1 unwind_xx_info_query
+DEF 0xb09bf      1806 type=2 bind=1 unwind_xx_ioctl
+DEF 0x128ec0        0 type=2 bind=1 tp_syscall_imp
+DEF 0x187bd4      216 type=1 bind=1 g_acf_array
+DEF 0x1892d0       84 type=1 bind=1 g_aco_array

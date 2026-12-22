@@ -1,0 +1,140 @@
+﻿======================================================================
+anogs len 3973352 entry 0x0
+                       addr=00000000 off=00000000 size=00000000 flags=0
+  .note.android.ident  addr=00000154 off=00000154 size=00000098 flags=2
+  .note.gnu.build-id   addr=000001ec off=000001ec size=00000024 flags=2
+  .dynsym              addr=00000210 off=00000210 size=00000f80 flags=2
+  .gnu.version         addr=00001190 off=00001190 size=000001f0 flags=2
+  .gnu.version_d       addr=00001380 off=00001380 size=00000038 flags=2
+  .gnu.version_r       addr=000013b8 off=000013b8 size=00000060 flags=2
+  .gnu.hash            addr=00001418 off=00001418 size=00000098 flags=2
+  .hash                addr=000014b0 off=000014b0 size=000007c8 flags=2
+  .dynstr              addr=00001c78 off=00001c78 size=00000a82 flags=2
+  .rel.dyn             addr=000026fc off=000026fc size=0002a898 flags=2
+  .ARM.exidx           addr=0002cf94 off=0002cf94 size=00016f40 flags=82
+  .rel.plt             addr=00043ed4 off=00043ed4 size=000006c8 flags=42
+  .ARM.extab           addr=0004459c off=0004459c size=0001ab50 flags=2
+  .rodata              addr=0005f0f0 off=0005f0f0 size=000764ec flags=32
+  .text                addr=000d55e0 off=000d55e0 size=002c3484 flags=6
+  .plt                 addr=00398a70 off=00398a70 size=00000db0 flags=6
+  .data.rel.ro         addr=0039d820 off=00399820 size=00004b4c flags=3
+  .fini_array          addr=003a236c off=0039e36c size=00000008 flags=3
+  .init_array          addr=003a2374 off=0039e374 size=0000010c flags=3
+  .dynamic             addr=003a2480 off=0039e480 size=000000f8 flags=3
+  .got                 addr=003a2578 off=0039e578 size=00000510 flags=3
+  .got.plt             addr=003a2a88 off=0039ea88 size=00000370 flags=3
+  .relro_padding       addr=003a2df8 off=0039edf8 size=00000208 flags=3
+  .data                addr=003a6e00 off=0039ee00 size=0002ad38 flags=3
+  .bss                 addr=003d1b40 off=003c9b38 size=0001878d flags=3
+  .ARM.attributes      addr=00000000 off=003c9b38 size=0000003c flags=0
+  .shstrtab            addr=00000000 off=003c9b74 size=00000113 flags=0
+  EXPORTS:
+    AnoSDKInit                       value=000e6e05 size=   692 bind=1 type=2 shndx=15
+    AnoSDKGetReportData3             value=000eb88b size=    70 bind=1 type=2 shndx=15
+    AnoSDKGetReportData              value=000e8b4b size=  2262 bind=1 type=2 shndx=15
+    AnoSDKOnRecvData                 value=000e9c43 size=   796 bind=1 type=2 shndx=15
+    AnoSDKIoctlOld                   value=000e9f5f size=  2534 bind=1 type=2 shndx=15
+    AnoSDKIoctl                      value=000ea945 size=  2010 bind=1 type=2 shndx=15
+    AnoSDKDelReportData3             value=000eb8d1 size=  1812 bind=1 type=2 shndx=15
+    AnoSDKGetReportData4             value=000ebfe5 size=   670 bind=1 type=2 shndx=15
+    AnoSDKOnRecvSignature            value=000ec997 size=   682 bind=1 type=2 shndx=15
+    AnoSDKInitEx                     value=000e70b9 size=  2036 bind=1 type=2 shndx=15
+    AnoSDKSetUserInfo                value=000e78ad size=   812 bind=1 type=2 shndx=15
+    AnoSDKDelReportData              value=000e9421 size=  2082 bind=1 type=2 shndx=15
+    AnoSDKDelReportData4             value=000ec283 size=  1812 bind=1 type=2 shndx=15
+    AnoSDKSetUserInfoWithLicense     value=000e7bd9 size=  1892 bind=1 type=2 shndx=15
+    AnoSDKFree                       value=000eb11f size=  1830 bind=1 type=2 shndx=15
+    AnoSDKForExport                  value=000ecf4d size=    70 bind=1 type=2 shndx=15
+    JNI_OnLoad                       value=000eee95 size=   364 bind=1 type=2 shndx=15
+    AnoSDKOnPause                    value=000e833d size=   696 bind=1 type=2 shndx=15
+    AnoSDKOnResume                   value=000e85f5 size=  1366 bind=1 type=2 shndx=15
+    AnoSDKGetReportData2             value=000eb845 size=    70 bind=1 type=2 shndx=15
+    AnoSDKRegistInfoListener         value=000ecc41 size=   780 bind=1 type=2 shndx=15
+======================================================================
+anort len 1579092 entry 0x0
+                       addr=00000000 off=00000000 size=00000000 flags=0
+  .note.android.ident  addr=00000154 off=00000154 size=00000098 flags=2
+  .note.gnu.build-id   addr=000001ec off=000001ec size=00000024 flags=2
+  .dynsym              addr=00000210 off=00000210 size=00000bd0 flags=2
+  .gnu.version         addr=00000de0 off=00000de0 size=0000017a flags=2
+  .gnu.version_d       addr=00000f5c off=00000f5c size=00000038 flags=2
+  .gnu.version_r       addr=00000f94 off=00000f94 size=00000080 flags=2
+  .gnu.hash            addr=00001014 off=00001014 size=000000fc flags=2
+  .hash                addr=00001110 off=00001110 size=000005f0 flags=2
+  .dynstr              addr=00001700 off=00001700 size=0000079c flags=2
+  .rel.dyn             addr=00001e9c off=00001e9c size=00002c40 flags=2
+  .ARM.exidx           addr=00004adc off=00004adc size=000048a0 flags=82
+  .rel.plt             addr=0000937c off=0000937c size=000004a8 flags=42
+  .ARM.extab           addr=00009824 off=00009824 size=00005c64 flags=2
+  .text                addr=0000f490 off=0000f490 size=0012ac30 flags=6
+  .plt                 addr=0013a0c0 off=0013a0c0 size=00000970 flags=6
+  .data.rel.ro         addr=0013ea30 off=0013aa30 size=0000183c flags=3
+  .fini_array          addr=0014026c off=0013c26c size=00000008 flags=3
+  .init_array          addr=00140274 off=0013c274 size=00000010 flags=3
+  .dynamic             addr=00140284 off=0013c284 size=00000100 flags=3
+  .got                 addr=00140384 off=0013c384 size=000000b4 flags=3
+  .got.plt             addr=00140438 off=0013c438 size=00000260 flags=3
+  .relro_padding       addr=00140698 off=0013c698 size=00003968 flags=3
+  .rodata              addr=00144698 off=0013c698 size=0003cad0 flags=33
+  .data                addr=00181200 off=00179200 size=00007f44 flags=3
+  .bss                 addr=00189148 off=00181144 size=00003b74 flags=3
+  .comment             addr=00000000 off=00181144 size=0000012d flags=30
+  .ARM.attributes      addr=00000000 off=00181271 size=0000003c flags=0
+  .shstrtab            addr=00000000 off=001812ad size=0000011c flags=0
+  EXPORTS:
+    ELF_HOOK_BRIDGE_stub3            value=00086681 size=    96 bind=1 type=2 shndx=14
+    xx3                              value=0008d8fd size=    66 bind=1 type=2 shndx=14
+    xxc                              value=00095a81 size=    66 bind=1 type=2 shndx=14
+    tp_syscall_imp                   value=00128ec0 size=     0 bind=1 type=2 shndx=14
+    ELF_HOOK_BRIDGE_stub4            value=00086e7d size=    96 bind=1 type=2 shndx=14
+    xx4                              value=0008e761 size=    66 bind=1 type=2 shndx=14
+    xxd                              value=000968e5 size=    66 bind=1 type=2 shndx=14
+    unwind_xx_info_query             value=000b0733 size=   652 bind=1 type=2 shndx=14
+    JNI_OnLoad                       value=0000fb49 size=  1128 bind=1 type=2 shndx=14
+    ELF_HOOK_BRIDGE_stub5            value=00087679 size=    96 bind=1 type=2 shndx=14
+    xx5                              value=0008f5c5 size=    66 bind=1 type=2 shndx=14
+    xxe                              value=00097749 size=    66 bind=1 type=2 shndx=14
+    g_acf_array                      value=00187bd4 size=   216 bind=1 type=1 shndx=24
+    ELF_HOOK_BRIDGE_stub6            value=00087975 size=    96 bind=1 type=2 shndx=14
+    xx6                              value=00090429 size=    66 bind=1 type=2 shndx=14
+    xxf                              value=000985ad size=    66 bind=1 type=2 shndx=14
+    unwind_xx_ioctl                  value=000b09bf size=  1806 bind=1 type=2 shndx=14
+    g_aco_array                      value=001892d0 size=    84 bind=1 type=1 shndx=25
+    ELF_HOOK_BRIDGE_stub7            value=00087cb1 size=    96 bind=1 type=2 shndx=14
+    xx7                              value=0009128d size=    66 bind=1 type=2 shndx=14
+    ELF_HOOK_BRIDGE_stub0            value=00085f81 size=    96 bind=1 type=2 shndx=14
+    ELF_HOOK_BRIDGE_stub8            value=00088199 size=    96 bind=1 type=2 shndx=14
+    xx0                              value=0008add1 size=    66 bind=1 type=2 shndx=14
+    xx8                              value=000920f1 size=    66 bind=1 type=2 shndx=14
+    ___cxa                           value=00085f61 size=    30 bind=1 type=2 shndx=14
+    ELF_HOOK_BRIDGE_stub1            value=000862bd size=    96 bind=1 type=2 shndx=14
+    ELF_HOOK_BRIDGE_stub9            value=000884e1 size=    96 bind=1 type=2 shndx=14
+    ELF_HOOK_BRIDGE_stub10           value=000889bd size=    96 bind=1 type=2 shndx=14
+    xx1                              value=0008bc35 size=    66 bind=1 type=2 shndx=14
+    xx9                              value=00092f55 size=    66 bind=1 type=2 shndx=14
+    xxa                              value=00093db9 size=    66 bind=1 type=2 shndx=14
+    ELF_HOOK_BRIDGE_stub2            value=00086365 size=    96 bind=1 type=2 shndx=14
+    ELF_HOOK_BRIDGE_stub11           value=00088a79 size=    96 bind=1 type=2 shndx=14
+    xx2                              value=0008ca99 size=    66 bind=1 type=2 shndx=14
+    xxb                              value=00094c1d size=    66 bind=1 type=2 shndx=14
+--- g_acf_array @ 187bd4 fileoff 17fbd4 ---
+    00187bd4  cd 10 0b 00 c9 ad 01 00 5d b6 01 00 e9 29 0b 00  ........]....)..
+    00187be4  69 2c 0b 00 51 27 0b 00 01 2f 0b 00 c1 16 0b 00  i,..Q'.../......
+    00187bf4  5d 19 0b 00 d3 21 0b 00 29 40 0b 00 91 48 0b 00  ]....!..)@...H..
+    00187c04  35 33 0b 00 69 3a 0b 00 73 4e 0b 00 31 53 0b 00  53..i:..sN..1S..
+    00187c14  f5 55 0b 00 9b 58 0b 00 41 5b 0b 00 bf 5d 0b 00  .U...X..A[...]..
+    00187c24  bf 64 0b 00 91 67 0b 00 25 6a 11 00 39 6a 11 00  .d...g..%j..9j..
+    00187c34  9f 69 02 00 c9 71 02 00 1d 5d 11 00 1b 14 0b 00  .i...q...]......
+    00187c44  a9 29 02 00 19 ab 01 00 c5 c4 01 00 a9 08 02 00  .)..............
+    00187c54  5b 16 02 00 39 2f 02 00 85 31 02 00 8d 1d 02 00  [...9/...1......
+    00187c64  49 6a 11 00 41 6a 11 00 3d 6a 11 00 45 6a 11 00  Ij..Aj..=j..Ej..
+    00187c74  4d 6a 11 00 71 84 11 00 95 84 11 00 e5 84 11 00  Mj..q...........
+    00187c84  39 85 11 00 51 6a 11 00 71 6a 11 00 0d 64 11 00  9...Qj..qj...d..
+    00187c94  35 65 11 00 21 66 11 00 81 76 10 00 89 89 11 00  5e..!f...v......
+    00187ca4  19 bc 01 00 91 87 11 00 01 00 00 00 00 48 14 00  .............H..
+    00187cb4  05 00 00 00 26 00 00 00 ac 4f 14 00 04 00 00 00  ....&....O......
+    00187cc4  3c 00 00 00 8e 4b 14 00 04 00 00 00 3e 00 00 00  <....K......>...
+    00187cd4  4d 4a 14 00 06 00 00 00 22 00 00 00 23 50 14 00  MJ......"...#P..
+    00187ce4  06 00 00 00 27 00 00 00 a8 46 14 00 2d 4c 14 00  ....'....F..-L..
+    00187cf4  0e 4a 14 00 eb 46 14 00 a5 48 14 00 86 4f 14 00  .J...F...H...O..
+    00187d04  ee 48 14 00 b1 4f 14 00 b6 4d 14 00 91 49 14 00  .H...O...M...I..

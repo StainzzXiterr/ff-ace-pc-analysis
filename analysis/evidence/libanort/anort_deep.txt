@@ -1,0 +1,552 @@
+CALL LINES (203):
+  0002acdc     blx 0x0014a170                           -> cacheflush  [in FUN_0002ab18@0002ab18]
+  0002b0fa     blx 0x0014a170                           -> cacheflush  [in ?]
+  0002be10     blx 0x0014a170                           -> cacheflush  [in FUN_0002bc18@0002bc18]
+  000322ac     blx 0x0014a1e0                           -> mmap  [in FUN_00031f1c@00031f1c]
+  00035bae     blx 0x0014a210                           -> access  [in FUN_00035900@00035900]
+  00035c02     blx 0x0014a210                           -> access  [in FUN_00035900@00035900]
+  00035cbe     blx 0x0014a220                           -> stat  [in FUN_00035900@00035900]
+  0003619e     blx 0x0014a220                           -> stat  [in FUN_00035900@00035900]
+  0003e69a     blx 0x0014a270                           -> dlsym  [in FUN_0003e484@0003e484]
+  0003ec58     blx 0x0014a290                           -> dlopen  [in FUN_0003e484@0003e484]
+  0003f7bc     blx 0x0014a2a0                           -> getpid  [in FUN_0003f57c@0003f57c]
+  000510bc     blx 0x0014a220                           -> stat  [in FUN_00050c1c@00050c1c]
+  00051312     blx 0x0014a220                           -> stat  [in FUN_00050c1c@00050c1c]
+  00063d2e     blx 0x0014a310                           -> readlink  [in FUN_0006386a@0006386a]
+  00064724     blx 0x0014a210                           -> access  [in FUN_000644dc@000644dc]
+  00066a14     blx 0x0014a2a0                           -> getpid  [in FUN_000667be@000667be]
+  0006e308     blx 0x0014a310                           -> readlink  [in FUN_0006dfce@0006dfce]
+  0006e55a     blx 0x0014a310                           -> readlink  [in FUN_0006dfce@0006dfce]
+  0006eb42     blx 0x0014a370                           -> fread  [in FUN_0006e6dc@0006e6dc]
+  0006f0de     blx 0x0014a380                           -> fopen  [in FUN_0006e6dc@0006e6dc]
+  0006fc66     blx 0x0014a390                           -> open  [in FUN_0006fb5c@0006fb5c]
+  0006fcde     blx 0x0014a390                           -> open  [in FUN_0006fb5c@0006fb5c]
+  000744a2     blx 0x0014a3b0                           -> fstat  [in FUN_000742c4@000742c4]
+  0007467c     blx 0x0014a3b0                           -> fstat  [in FUN_000742c4@000742c4]
+  00074f04     blx 0x0014a3b0                           -> fstat  [in FUN_00074a3e@00074a3e]
+  00075f62     blx 0x0014a310                           -> readlink  [in FUN_00075d46@00075d46]
+  00077894     blx 0x0014a3b0                           -> fstat  [in FUN_000773c6@000773c6]
+  00091af6     blx 0x0014a430                           -> sigaction  [in FUN_0009142e@0009142e]
+  00091cba     blx 0x0014a430                           -> sigaction  [in FUN_0009142e@0009142e]
+  00097b3c     blx 0x0014a440                           -> sendto  [in FUN_000979ee@000979ee]
+  00097e60     blx 0x0014a440                           -> sendto  [in FUN_00097d2a@00097d2a]
+  00097fce     blx 0x0014a440                           -> sendto  [in FUN_00097d2a@00097d2a]
+  00099da2     blx 0x0014a170                           -> cacheflush  [in FUN_000992d8@000992d8]
+  000a9114     blx 0x0014a470                           -> kill  [in FUN_000a8fb4@000a8fb4]
+  000a9232     blx 0x0014a470                           -> kill  [in FUN_000a8fb4@000a8fb4]
+  000a948a     blx 0x0014a480                           -> mprotect  [in FUN_000a9282@000a9282]
+  000af2e0     blx 0x0014a490                           -> memcmp  [in FUN_000ae860@000ae860]
+  000b459e     blx 0x0014a310                           -> readlink  [in FUN_000b4406@000b4406]
+  000b4658     blx 0x0014a210                           -> access  [in FUN_000b4406@000b4406]
+  000b528e     blx 0x0014a310                           -> readlink  [in FUN_000b4fb4@000b4fb4]
+  000b878e     blx 0x0014a220                           -> stat  [in FUN_000b86fa@000b86fa]
+  000b89ba     blx 0x0014a220                           -> stat  [in FUN_000b86fa@000b86fa]
+  000b8ace     blx 0x0014a220                           -> stat  [in FUN_000b89dc@000b89dc]
+  000b8b22     blx 0x0014a2a0                           -> getpid  [in FUN_000b89dc@000b89dc]
+  000c286a     blx 0x0014a380                           -> fopen  [in FUN_000c2750@000c2750]
+  000c2910     blx 0x0014a380                           -> fopen  [in FUN_000c2750@000c2750]
+  000c2ad6     blx 0x0014a370                           -> fread  [in ?]
+  000c2b14     blx 0x0014a370                           -> fread  [in ?]
+  000c4a0e     bx r12                                   -> sendto  [in FUN_000c4890@000c4890]
+  000c5442     blx 0x0014a500                           -> strcmp  [in FUN_000c5330@000c5330]
+  000c54a2     blx 0x0014a500                           -> strcmp  [in FUN_000c5330@000c5330]
+  000ca2f2     blx 0x0014a2a0                           -> getpid  [in FUN_000c9fb4@000c9fb4]
+  000cf06a     blx 0x0014a210                           -> access  [in FUN_000ce040@000ce040]
+  000d452e     blx 0x0014a210                           -> access  [in FUN_000d4410@000d4410]
+  000d45dc     blx 0x0014a210                           -> access  [in FUN_000d4410@000d4410]
+  000e3042     blx 0x0014a550                           -> munmap  [in FUN_000e2f60@000e2f60]
+  000e31ae     blx 0x0014a170                           -> cacheflush  [in FUN_000e305c@000e305c]
+  000e33f6     blx 0x0014a1e0                           -> mmap  [in FUN_000e305c@000e305c]
+  000e3520     blx 0x0014a170                           -> cacheflush  [in FUN_000e305c@000e305c]
+  000e57b8     blx 0x0014a0f0                           -> __cxa_atexit  [in _INIT_2@000e55c0]
+  000e5964     blx 0x0014a0f0                           -> __cxa_atexit  [in _INIT_2@000e55c0]
+  000f9d5e     blx 0x0014a210                           -> access  [in FUN_000f96d6@000f96d6]
+  000fcd62     blx 0x0014a210                           -> access  [in FUN_000fc4e2@000fc4e2]
+  0010070a     blx 0x0014a210                           -> access  [in FUN_00100082@00100082]
+  001120d6     blx 0x0014a220                           -> stat  [in FUN_001120c0@001120c0]
+  001121f8     blx 0x0014a210                           -> access  [in FUN_0011219e@0011219e]
+  001122da     blx 0x0014a210                           -> access  [in FUN_00112230@00112230]
+  00112982     blx 0x0014a3b0                           -> fstat  [in FUN_00112974@00112974]
+  001158d8     blx 0x0014a510                           -> strstr  [in FUN_0011575c@0011575c]
+  001158e2     blx 0x0014a510                           -> strstr  [in FUN_0011575c@0011575c]
+  001158ec     blx 0x0014a510                           -> strstr  [in FUN_0011575c@0011575c]
+  00115904     blx 0x0014a510                           -> strstr  [in FUN_0011575c@0011575c]
+  00115b38     blx 0x0014a220                           -> stat  [in FUN_00115afa@00115afa]
+  00115bc6     blx 0x0014a220                           -> stat  [in FUN_00115afa@00115afa]
+  001169de     blx 0x0014a550                           -> munmap  [in FUN_001169ce@001169ce]
+  00116a1e     blx 0x0014a1e0                           -> mmap  [in FUN_001169e6@001169e6]
+  00116a3e     blx 0x0014a550                           -> munmap  [in FUN_001169e6@001169e6]
+  0011731e     blx 0x0014a6a0                           -> pthread_create  [in FUN_001172d0@001172d0]
+  001174ec     blx 0x0014a2a0                           -> getpid  [in FUN_00117484@00117484]
+  00117a64     blx 0x0014a210                           -> access  [in FUN_001179fc@001179fc]
+  00117a6e     blx 0x0014a220                           -> stat  [in FUN_001179fc@001179fc]
+  00117af6     blx 0x0014a210                           -> access  [in FUN_00117a98@00117a98]
+  00117b02     blx 0x0014a220                           -> stat  [in FUN_00117a98@00117a98]
+  00117ba4     blx 0x0014a210                           -> access  [in FUN_00117b28@00117b28]
+  00117bae     blx 0x0014a220                           -> stat  [in FUN_00117b28@00117b28]
+  0011a7de     blx 0x0014a1e0                           -> mmap  [in FUN_0011a7c4@0011a7c4]
+  0011a828     blx 0x0014a2a0                           -> getpid  [in FUN_0011a7c4@0011a7c4]
+  0011a82e     blx 0x0014a470                           -> kill  [in FUN_0011a7c4@0011a7c4]
+  0011a856     blx 0x0014a480                           -> mprotect  [in FUN_0011a7c4@0011a7c4]
+  0011a88a     blx 0x0014a1e0                           -> mmap  [in FUN_0011a870@0011a870]
+  0011a8d4     blx 0x0014a2a0                           -> getpid  [in FUN_0011a870@0011a870]
+  0011a8da     blx 0x0014a470                           -> kill  [in FUN_0011a870@0011a870]
+  0011a902     blx 0x0014a480                           -> mprotect  [in FUN_0011a870@0011a870]
+  0011ae54     blx 0x0014a380                           -> fopen  [in FUN_0011ae14@0011ae14]
+  0011af3a     blx 0x0014a3b0                           -> fstat  [in FUN_0011af1a@0011af1a]
+  0011b078     blx 0x0014a710                           -> lseek  [in FUN_0011afca@0011afca]
+  0011ca00     blx 0x0014a480                           -> mprotect  [in FUN_0011c9b0@0011c9b0]
+  0011ca42     blx 0x0014a1e0                           -> mmap  [in FUN_0011c9b0@0011c9b0]
+  0011d2ae     blx 0x0014a500                           -> strcmp  [in FUN_0011d294@0011d294]
+  0011d2f8     blx 0x0014a500                           -> strcmp  [in FUN_0011d2e8@0011d2e8]
+  0011d314     blx 0x0014a500                           -> strcmp  [in FUN_0011d2e8@0011d2e8]
+  0011d346     blx 0x0014a500                           -> strcmp  [in FUN_0011d334@0011d334]
+  0011d35a     blx 0x0014a500                           -> strcmp  [in FUN_0011d334@0011d334]
+  0011d55c     blx 0x0014a500                           -> strcmp  [in FUN_0011d540@0011d540]
+  0011d58e     blx 0x0014a500                           -> strcmp  [in FUN_0011d574@0011d574]
+  0011f6fe     blx 0x0014a290                           -> dlopen  [in FUN_0011f6dc@0011f6dc]
+  0011f716     blx 0x0014a270                           -> dlsym  [in FUN_0011f6dc@0011f6dc]
+  0011f730     blx 0x0014a270                           -> dlsym  [in FUN_0011f6dc@0011f6dc]
+  0011f742     blx 0x0014a840                           -> dladdr  [in FUN_0011f6dc@0011f6dc]
+  00120830     blx 0x0014a1e0                           -> mmap  [in FUN_001207e6@001207e6]
+  00120880     blx 0x0014a550                           -> munmap  [in FUN_001207e6@001207e6]
+  00120e8c     blx 0x0014a210                           -> access  [in FUN_00120e48@00120e48]
+  00121274     blx 0x0014a210                           -> access  [in FUN_00121230@00121230]
+  001236ee     blx 0x0014a850                           -> gettid  [in FUN_001236e4@001236e4]
+  00124ee2     blx 0x0014a210                           -> access  [in FUN_00124ed2@00124ed2]
+  00125692     blx 0x0014a880                           -> connect  [in FUN_00124ed2@00124ed2]
+  001256c6     blx 0x0014a890                           -> socket  [in FUN_001256a8@001256a8]
+  0012570e     blx 0x0014a440                           -> sendto  [in FUN_001256fe@001256fe]
+  00125984     blx 0x0014a2a0                           -> getpid  [in FUN_0012595a@0012595a]
+  0012598a     blx 0x0014a850                           -> gettid  [in FUN_0012595a@0012595a]
+  00125ee2     blx 0x0014a170                           -> cacheflush  [in FUN_00125e50@00125e50]
+  00125f8e     blx 0x0014a430                           -> sigaction  [in FUN_00125f38@00125f38]
+  00126018     blx 0x0014a710                           -> lseek  [in FUN_00125ff4@00125ff4]
+  0012602a     blx 0x0014a710                           -> lseek  [in FUN_00125ff4@00125ff4]
+  0012603e     blx 0x0014a710                           -> lseek  [in FUN_00125ff4@00125ff4]
+  001260a2     blx 0x0014a1e0                           -> mmap  [in FUN_00125ff4@00125ff4]
+  00126150     blx 0x0014a550                           -> munmap  [in FUN_00125ff4@00125ff4]
+  0012615e     blx 0x0014a550                           -> munmap  [in FUN_00125ff4@00125ff4]
+  001267aa     blx 0x0014a170                           -> cacheflush  [in FUN_0012674a@0012674a]
+  00128830     blx 0x0014a1e0                           -> mmap  [in FUN_001287c0@001287c0]
+  001290f6     blx 0x0014a2a0                           -> getpid  [in FUN_001290d8@001290d8]
+  00129204     blx 0x0014a210                           -> access  [in FUN_00129158@00129158]
+  00129510     blx 0x0014a210                           -> access  [in FUN_001293cc@001293cc]
+  0012960a     blx 0x0014a8c0                           -> fork  [in FUN_001293cc@001293cc]
+  0012963e     blx 0x0014a8d0                           -> execv  [in FUN_001293cc@001293cc]
+  00129644     blx 0x0014a8e0                           -> _exit  [in FUN_001293cc@001293cc]
+  0012c2ea     blx 0x0014a780                           -> select  [in FUN_0012c296@0012c296]
+  0012df16     blx 0x0014a1e0                           -> mmap  [in FUN_0012dee2@0012dee2]
+  0012df46     blx 0x0014a550                           -> munmap  [in FUN_0012df30@0012df30]
+  0012e1f6     blx 0x0014a850                           -> gettid  [in FUN_0012e1f0@0012e1f0]
+  0012e2d2     blx 0x0014a950                           -> ptrace  [in FUN_0012e2a2@0012e2a2]
+  0012e2f8     blx 0x0014a960                           -> waitpid  [in FUN_0012e2e0@0012e2e0]
+  0012ee6a     blx 0x0014a220                           -> stat  [in FUN_0012ee44@0012ee44]
+  00135632     blx 0x0014a170                           -> cacheflush  [in FUN_00135626@00135626]
+  0013567c     blx 0x0014a170                           -> cacheflush  [in FUN_0013565c@0013565c]
+  001356a8     blx 0x0014a1e0                           -> mmap  [in FUN_00135684@00135684]
+  001356ce     blx 0x0014a550                           -> munmap  [in FUN_001356bc@001356bc]
+  00138cf8     blx 0x0014a9a0                           -> prctl  [in FUN_00138ca4@00138ca4]
+  00138f76     blx 0x0014a850                           -> gettid  [in FUN_00138f58@00138f58]
+  0013a93c     blx 0x0014a210                           -> access  [in FUN_0013a910@0013a910]
+  00149412     blx 0x0014a780                           -> select  [in FUN_00149386@00149386]
+  001494fa     blx 0x0014a440                           -> sendto  [in FUN_001494cc@001494cc]
+  00149536     blx 0x0014a890                           -> socket  [in FUN_0014951e@0014951e]
+  00149572     blx 0x0014a880                           -> connect  [in FUN_0014951e@0014951e]
+  001495b4     blx 0x0014aa00                           -> setsockopt  [in FUN_00149590@00149590]
+  001495ce     blx 0x0014aa00                           -> setsockopt  [in FUN_00149590@00149590]
+  00149608     blx 0x0014a890                           -> socket  [in FUN_001495e0@001495e0]
+  0014963e     blx 0x0014a880                           -> connect  [in FUN_001495e0@001495e0]
+  00149684     blx 0x0014a890                           -> socket  [in FUN_0014965c@0014965c]
+  00149efe     bx r12                                   -> __cxa_atexit  [in _INIT_1@000334d0]
+  00149f3a     bx r12                                   -> strstr  [in FUN_000c55f4@000c55f4]
+  00149fa6     bx r12                                   -> cacheflush  [in FUN_00117996@00117996]
+  00149fd6     bx r12                                   -> mprotect  [in FUN_0011ad98@0011ad98]
+  0014a02a     bx r12                                   -> fread  [in FUN_0011b1a6@0011b1a6]
+  0014a04e     bx r12                                   -> select  [in FUN_0011b540@0011b540]
+  0014a08a     bx r12                                   -> mmap  [in FUN_00125ff4@00125ff4]
+  0014a096     bx r12                                   -> dlsym  [in FUN_000976f2@000976f2]
+  0014a0a2     bx r12                                   -> munmap  [in FUN_001287c0@001287c0]
+  0014a0f8     ldr pc,[r12,#0x350]!                     -> __cxa_atexit  [in __cxa_atexit@0014a0f0]
+  0014a178     ldr pc,[r12,#0x2f0]!                     -> cacheflush  [in cacheflush@0014a170]
+  0014a1e8     ldr pc,[r12,#0x29c]!                     -> mmap  [in mmap@0014a1e0]
+  0014a218     ldr pc,[r12,#0x278]!                     -> access  [in access@0014a210]
+  0014a228     ldr pc,[r12,#0x26c]!                     -> stat  [in stat@0014a220]
+  0014a278     ldr pc,[r12,#0x230]!                     -> dlsym  [in dlsym@0014a270]
+  0014a298     ldr pc,[r12,#0x218]!                     -> dlopen  [in dlopen@0014a290]
+  0014a2a8     ldr pc,[r12,#0x20c]!                     -> getpid  [in getpid@0014a2a0]
+  0014a318     ldr pc,[r12,#0x1b8]!                     -> readlink  [in readlink@0014a310]
+  0014a378     ldr pc,[r12,#0x170]!                     -> fread  [in fread@0014a370]
+  0014a388     ldr pc,[r12,#0x164]!                     -> fopen  [in fopen@0014a380]
+  0014a398     ldr pc,[r12,#0x158]!                     -> open  [in open@0014a390]
+  0014a3b8     ldr pc,[r12,#0x140]!                     -> fstat  [in fstat@0014a3b0]
+  0014a438     ldr pc,[r12,#0xe0]!                      -> sigaction  [in sigaction@0014a430]
+  0014a448     ldr pc,[r12,#0xd4]!                      -> sendto  [in sendto@0014a440]
+  0014a478     ldr pc,[r12,#0xb0]!                      -> kill  [in kill@0014a470]
+  0014a488     ldr pc,[r12,#0xa4]!                      -> mprotect  [in mprotect@0014a480]
+  0014a498     ldr pc,[r12,#0x98]!                      -> memcmp  [in memcmp@0014a490]
+  0014a508     ldr pc,[r12,#0x44]!                      -> strcmp  [in strcmp@0014a500]
+  0014a518     ldr pc,[r12,#0x38]!                      -> strstr  [in strstr@0014a510]
+  0014a558     ldr pc,[r12,#0x8]!                       -> munmap  [in munmap@0014a550]
+  0014a6a8     ldr pc,[r12,#0xf0c]!                     -> pthread_create  [in pthread_create@0014a6a0]
+  0014a718     ldr pc,[r12,#0xeb8]!                     -> lseek  [in lseek@0014a710]
+  0014a788     ldr pc,[r12,#0xe64]!                     -> select  [in select@0014a780]
+  0014a848     ldr pc,[r12,#0xdd4]!                     -> dladdr  [in dladdr@0014a840]
+  0014a858     ldr pc,[r12,#0xdc8]!                     -> gettid  [in gettid@0014a850]
+  0014a888     ldr pc,[r12,#0xda4]!                     -> connect  [in connect@0014a880]
+  0014a898     ldr pc,[r12,#0xd98]!                     -> socket  [in socket@0014a890]
+  0014a8c8     ldr pc,[r12,#0xd74]!                     -> fork  [in fork@0014a8c0]
+  0014a8d8     ldr pc,[r12,#0xd68]!                     -> execv  [in execv@0014a8d0]
+  0014a8e8     ldr pc,[r12,#0xd5c]!                     -> _exit  [in _exit@0014a8e0]
+  0014a958     ldr pc,[r12,#0xd08]!                     -> ptrace  [in ptrace@0014a950]
+  0014a968     ldr pc,[r12,#0xcfc]!                     -> waitpid  [in waitpid@0014a960]
+  0014a9a8     ldr pc,[r12,#0xccc]!                     -> prctl  [in prctl@0014a9a0]
+  0014aa08     ldr pc,[r12,#0xc84]!                     -> setsockopt  [in setsockopt@0014aa00]
+
+CALL TARGET SUMMARY:
+  __cxa_atexit (4)
+      _INIT_2@000e55c0 from 000e57b8
+      _INIT_2@000e55c0 from 000e5964
+      _INIT_1@000334d0 from 00149efe
+      __cxa_atexit@0014a0f0 from 0014a0f8
+  _exit (2)
+      FUN_001293cc@001293cc from 00129644
+      _exit@0014a8e0 from 0014a8e8
+  access (22)
+      FUN_00035900@00035900 from 00035bae
+      FUN_00035900@00035900 from 00035c02
+      FUN_000644dc@000644dc from 00064724
+      FUN_000b4406@000b4406 from 000b4658
+      FUN_000ce040@000ce040 from 000cf06a
+      FUN_000d4410@000d4410 from 000d452e
+      FUN_000d4410@000d4410 from 000d45dc
+      FUN_000f96d6@000f96d6 from 000f9d5e
+      FUN_000fc4e2@000fc4e2 from 000fcd62
+      FUN_00100082@00100082 from 0010070a
+      FUN_0011219e@0011219e from 001121f8
+      FUN_00112230@00112230 from 001122da
+      FUN_001179fc@001179fc from 00117a64
+      FUN_00117a98@00117a98 from 00117af6
+      FUN_00117b28@00117b28 from 00117ba4
+      FUN_00120e48@00120e48 from 00120e8c
+      FUN_00121230@00121230 from 00121274
+      FUN_00124ed2@00124ed2 from 00124ee2
+      FUN_00129158@00129158 from 00129204
+      FUN_001293cc@001293cc from 00129510
+      FUN_0013a910@0013a910 from 0013a93c
+      access@0014a210 from 0014a218
+  cacheflush (12)
+      FUN_0002ab18@0002ab18 from 0002acdc
+      ? from 0002b0fa
+      FUN_0002bc18@0002bc18 from 0002be10
+      FUN_000992d8@000992d8 from 00099da2
+      FUN_000e305c@000e305c from 000e31ae
+      FUN_000e305c@000e305c from 000e3520
+      FUN_00125e50@00125e50 from 00125ee2
+      FUN_0012674a@0012674a from 001267aa
+      FUN_00135626@00135626 from 00135632
+      FUN_0013565c@0013565c from 0013567c
+      FUN_00117996@00117996 from 00149fa6
+      cacheflush@0014a170 from 0014a178
+  connect (4)
+      FUN_00124ed2@00124ed2 from 00125692
+      FUN_0014951e@0014951e from 00149572
+      FUN_001495e0@001495e0 from 0014963e
+      connect@0014a880 from 0014a888
+  dladdr (2)
+      FUN_0011f6dc@0011f6dc from 0011f742
+      dladdr@0014a840 from 0014a848
+  dlopen (3)
+      FUN_0003e484@0003e484 from 0003ec58
+      FUN_0011f6dc@0011f6dc from 0011f6fe
+      dlopen@0014a290 from 0014a298
+  dlsym (5)
+      FUN_0003e484@0003e484 from 0003e69a
+      FUN_0011f6dc@0011f6dc from 0011f716
+      FUN_0011f6dc@0011f6dc from 0011f730
+      FUN_000976f2@000976f2 from 0014a096
+      dlsym@0014a270 from 0014a278
+  execv (2)
+      FUN_001293cc@001293cc from 0012963e
+      execv@0014a8d0 from 0014a8d8
+  fopen (5)
+      FUN_0006e6dc@0006e6dc from 0006f0de
+      FUN_000c2750@000c2750 from 000c286a
+      FUN_000c2750@000c2750 from 000c2910
+      FUN_0011ae14@0011ae14 from 0011ae54
+      fopen@0014a380 from 0014a388
+  fork (2)
+      FUN_001293cc@001293cc from 0012960a
+      fork@0014a8c0 from 0014a8c8
+  fread (5)
+      FUN_0006e6dc@0006e6dc from 0006eb42
+      ? from 000c2ad6
+      ? from 000c2b14
+      FUN_0011b1a6@0011b1a6 from 0014a02a
+      fread@0014a370 from 0014a378
+  fstat (7)
+      FUN_000742c4@000742c4 from 000744a2
+      FUN_000742c4@000742c4 from 0007467c
+      FUN_00074a3e@00074a3e from 00074f04
+      FUN_000773c6@000773c6 from 00077894
+      FUN_00112974@00112974 from 00112982
+      FUN_0011af1a@0011af1a from 0011af3a
+      fstat@0014a3b0 from 0014a3b8
+  getpid (10)
+      FUN_0003f57c@0003f57c from 0003f7bc
+      FUN_000667be@000667be from 00066a14
+      FUN_000b89dc@000b89dc from 000b8b22
+      FUN_000c9fb4@000c9fb4 from 000ca2f2
+      FUN_00117484@00117484 from 001174ec
+      FUN_0011a7c4@0011a7c4 from 0011a828
+      FUN_0011a870@0011a870 from 0011a8d4
+      FUN_0012595a@0012595a from 00125984
+      FUN_001290d8@001290d8 from 001290f6
+      getpid@0014a2a0 from 0014a2a8
+  gettid (5)
+      FUN_001236e4@001236e4 from 001236ee
+      FUN_0012595a@0012595a from 0012598a
+      FUN_0012e1f0@0012e1f0 from 0012e1f6
+      FUN_00138f58@00138f58 from 00138f76
+      gettid@0014a850 from 0014a858
+  kill (5)
+      FUN_000a8fb4@000a8fb4 from 000a9114
+      FUN_000a8fb4@000a8fb4 from 000a9232
+      FUN_0011a7c4@0011a7c4 from 0011a82e
+      FUN_0011a870@0011a870 from 0011a8da
+      kill@0014a470 from 0014a478
+  lseek (5)
+      FUN_0011afca@0011afca from 0011b078
+      FUN_00125ff4@00125ff4 from 00126018
+      FUN_00125ff4@00125ff4 from 0012602a
+      FUN_00125ff4@00125ff4 from 0012603e
+      lseek@0014a710 from 0014a718
+  memcmp (2)
+      FUN_000ae860@000ae860 from 000af2e0
+      memcmp@0014a490 from 0014a498
+  mmap (13)
+      FUN_00031f1c@00031f1c from 000322ac
+      FUN_000e305c@000e305c from 000e33f6
+      FUN_001169e6@001169e6 from 00116a1e
+      FUN_0011a7c4@0011a7c4 from 0011a7de
+      FUN_0011a870@0011a870 from 0011a88a
+      FUN_0011c9b0@0011c9b0 from 0011ca42
+      FUN_001207e6@001207e6 from 00120830
+      FUN_00125ff4@00125ff4 from 001260a2
+      FUN_001287c0@001287c0 from 00128830
+      FUN_0012dee2@0012dee2 from 0012df16
+      FUN_00135684@00135684 from 001356a8
+      FUN_00125ff4@00125ff4 from 0014a08a
+      mmap@0014a1e0 from 0014a1e8
+  mprotect (6)
+      FUN_000a9282@000a9282 from 000a948a
+      FUN_0011a7c4@0011a7c4 from 0011a856
+      FUN_0011a870@0011a870 from 0011a902
+      FUN_0011c9b0@0011c9b0 from 0011ca00
+      FUN_0011ad98@0011ad98 from 00149fd6
+      mprotect@0014a480 from 0014a488
+  munmap (10)
+      FUN_000e2f60@000e2f60 from 000e3042
+      FUN_001169ce@001169ce from 001169de
+      FUN_001169e6@001169e6 from 00116a3e
+      FUN_001207e6@001207e6 from 00120880
+      FUN_00125ff4@00125ff4 from 00126150
+      FUN_00125ff4@00125ff4 from 0012615e
+      FUN_0012df30@0012df30 from 0012df46
+      FUN_001356bc@001356bc from 001356ce
+      FUN_001287c0@001287c0 from 0014a0a2
+      munmap@0014a550 from 0014a558
+  open (3)
+      FUN_0006fb5c@0006fb5c from 0006fc66
+      FUN_0006fb5c@0006fb5c from 0006fcde
+      open@0014a390 from 0014a398
+  prctl (2)
+      FUN_00138ca4@00138ca4 from 00138cf8
+      prctl@0014a9a0 from 0014a9a8
+  pthread_create (2)
+      FUN_001172d0@001172d0 from 0011731e
+      pthread_create@0014a6a0 from 0014a6a8
+  ptrace (2)
+      FUN_0012e2a2@0012e2a2 from 0012e2d2
+      ptrace@0014a950 from 0014a958
+  readlink (7)
+      FUN_0006386a@0006386a from 00063d2e
+      FUN_0006dfce@0006dfce from 0006e308
+      FUN_0006dfce@0006dfce from 0006e55a
+      FUN_00075d46@00075d46 from 00075f62
+      FUN_000b4406@000b4406 from 000b459e
+      FUN_000b4fb4@000b4fb4 from 000b528e
+      readlink@0014a310 from 0014a318
+  select (4)
+      FUN_0012c296@0012c296 from 0012c2ea
+      FUN_00149386@00149386 from 00149412
+      FUN_0011b540@0011b540 from 0014a04e
+      select@0014a780 from 0014a788
+  sendto (7)
+      FUN_000979ee@000979ee from 00097b3c
+      FUN_00097d2a@00097d2a from 00097e60
+      FUN_00097d2a@00097d2a from 00097fce
+      FUN_000c4890@000c4890 from 000c4a0e
+      FUN_001256fe@001256fe from 0012570e
+      FUN_001494cc@001494cc from 001494fa
+      sendto@0014a440 from 0014a448
+  setsockopt (3)
+      FUN_00149590@00149590 from 001495b4
+      FUN_00149590@00149590 from 001495ce
+      setsockopt@0014aa00 from 0014aa08
+  sigaction (4)
+      FUN_0009142e@0009142e from 00091af6
+      FUN_0009142e@0009142e from 00091cba
+      FUN_00125f38@00125f38 from 00125f8e
+      sigaction@0014a430 from 0014a438
+  socket (5)
+      FUN_001256a8@001256a8 from 001256c6
+      FUN_0014951e@0014951e from 00149536
+      FUN_001495e0@001495e0 from 00149608
+      FUN_0014965c@0014965c from 00149684
+      socket@0014a890 from 0014a898
+  stat (15)
+      FUN_00035900@00035900 from 00035cbe
+      FUN_00035900@00035900 from 0003619e
+      FUN_00050c1c@00050c1c from 000510bc
+      FUN_00050c1c@00050c1c from 00051312
+      FUN_000b86fa@000b86fa from 000b878e
+      FUN_000b86fa@000b86fa from 000b89ba
+      FUN_000b89dc@000b89dc from 000b8ace
+      FUN_001120c0@001120c0 from 001120d6
+      FUN_00115afa@00115afa from 00115b38
+      FUN_00115afa@00115afa from 00115bc6
+      FUN_001179fc@001179fc from 00117a6e
+      FUN_00117a98@00117a98 from 00117b02
+      FUN_00117b28@00117b28 from 00117bae
+      FUN_0012ee44@0012ee44 from 0012ee6a
+      stat@0014a220 from 0014a228
+  strcmp (10)
+      FUN_000c5330@000c5330 from 000c5442
+      FUN_000c5330@000c5330 from 000c54a2
+      FUN_0011d294@0011d294 from 0011d2ae
+      FUN_0011d2e8@0011d2e8 from 0011d2f8
+      FUN_0011d2e8@0011d2e8 from 0011d314
+      FUN_0011d334@0011d334 from 0011d346
+      FUN_0011d334@0011d334 from 0011d35a
+      FUN_0011d540@0011d540 from 0011d55c
+      FUN_0011d574@0011d574 from 0011d58e
+      strcmp@0014a500 from 0014a508
+  strstr (6)
+      FUN_0011575c@0011575c from 001158d8
+      FUN_0011575c@0011575c from 001158e2
+      FUN_0011575c@0011575c from 001158ec
+      FUN_0011575c@0011575c from 00115904
+      FUN_000c55f4@000c55f4 from 00149f3a
+      strstr@0014a510 from 0014a518
+  waitpid (2)
+      FUN_0012e2e0@0012e2e0 from 0012e2f8
+      waitpid@0014a960 from 0014a968
+
+SVC BY FUNCTION (total=107):
+  00032f38     FUN_00032f38                 svc=2
+  0001f7b8     FUN_0001f7b8                 svc=1
+  00033184     FUN_00033184                 svc=1
+  000e237c     FUN_000e237c                 svc=1
+  0010a186     FUN_0010a186                 svc=1
+  0010a254     FUN_0010a254                 svc=1
+  0010a32e     FUN_0010a32e                 svc=1
+  0010a408     FUN_0010a408                 svc=1
+  0010a4e2     FUN_0010a4e2                 svc=1
+  0010a5bc     FUN_0010a5bc                 svc=1
+  0010a696     FUN_0010a696                 svc=1
+  0010a770     FUN_0010a770                 svc=1
+  0010a84a     FUN_0010a84a                 svc=1
+  0010a924     FUN_0010a924                 svc=1
+  0010a9fe     FUN_0010a9fe                 svc=1
+  0010aad8     FUN_0010aad8                 svc=1
+  0010abb2     FUN_0010abb2                 svc=1
+  0010ac8c     FUN_0010ac8c                 svc=1
+  0010ad66     FUN_0010ad66                 svc=1
+  0010ae40     FUN_0010ae40                 svc=1
+  0010af1a     FUN_0010af1a                 svc=1
+  0010aff4     FUN_0010aff4                 svc=1
+  0010b0ce     FUN_0010b0ce                 svc=1
+  0010b1a8     FUN_0010b1a8                 svc=1
+  0010b282     FUN_0010b282                 svc=1
+  0010b35c     FUN_0010b35c                 svc=1
+  0010b436     FUN_0010b436                 svc=1
+  0010b510     FUN_0010b510                 svc=1
+  0010b5ea     FUN_0010b5ea                 svc=1
+  0010b6c4     FUN_0010b6c4                 svc=1
+  0010b79e     FUN_0010b79e                 svc=1
+  0010b878     FUN_0010b878                 svc=1
+  0010b952     FUN_0010b952                 svc=1
+  0010ba2c     FUN_0010ba2c                 svc=1
+  0010bb06     FUN_0010bb06                 svc=1
+  0010bbe0     FUN_0010bbe0                 svc=1
+  0010bcba     FUN_0010bcba                 svc=1
+  0010bd94     FUN_0010bd94                 svc=1
+  0010be6e     FUN_0010be6e                 svc=1
+  0010bf48     FUN_0010bf48                 svc=1
+  0010c022     FUN_0010c022                 svc=1
+  0010c0fc     FUN_0010c0fc                 svc=1
+  0010c1d6     FUN_0010c1d6                 svc=1
+  0010c2b0     FUN_0010c2b0                 svc=1
+  0010c38a     FUN_0010c38a                 svc=1
+  0010c464     FUN_0010c464                 svc=1
+  0010c53e     FUN_0010c53e                 svc=1
+  0010c618     FUN_0010c618                 svc=1
+  0010c6f2     FUN_0010c6f2                 svc=1
+  0010c7cc     FUN_0010c7cc                 svc=1
+  0010c8a6     FUN_0010c8a6                 svc=1
+  0010c980     FUN_0010c980                 svc=1
+  0010ca5a     FUN_0010ca5a                 svc=1
+  0010cb34     FUN_0010cb34                 svc=1
+  0010cc0e     FUN_0010cc0e                 svc=1
+  0010cce8     FUN_0010cce8                 svc=1
+  0010cdc2     FUN_0010cdc2                 svc=1
+  0010ce9c     FUN_0010ce9c                 svc=1
+  0010cf76     FUN_0010cf76                 svc=1
+  0010d050     FUN_0010d050                 svc=1
+  0010d12a     FUN_0010d12a                 svc=1
+  0010d204     FUN_0010d204                 svc=1
+  0010d2de     FUN_0010d2de                 svc=1
+  0010d3b8     FUN_0010d3b8                 svc=1
+  0010d492     FUN_0010d492                 svc=1
+  0010d56c     FUN_0010d56c                 svc=1
+  0010d646     FUN_0010d646                 svc=1
+  0010d720     FUN_0010d720                 svc=1
+  0010d7fa     FUN_0010d7fa                 svc=1
+  0010d8d4     FUN_0010d8d4                 svc=1
+  0010d9ae     FUN_0010d9ae                 svc=1
+  0010da88     FUN_0010da88                 svc=1
+  0010db62     FUN_0010db62                 svc=1
+  0010dc3c     FUN_0010dc3c                 svc=1
+  0010dd16     FUN_0010dd16                 svc=1
+  0010ddf0     FUN_0010ddf0                 svc=1
+  0010deca     FUN_0010deca                 svc=1
+  0010dfa4     FUN_0010dfa4                 svc=1
+  0010e07e     FUN_0010e07e                 svc=1
+  0010e158     FUN_0010e158                 svc=1
+  0010e232     FUN_0010e232                 svc=1
+  0010e30c     FUN_0010e30c                 svc=1
+  0010e3e6     FUN_0010e3e6                 svc=1
+  0010e4c0     FUN_0010e4c0                 svc=1
+  0010e59a     FUN_0010e59a                 svc=1
+  0010e674     FUN_0010e674                 svc=1
+  0010e74e     FUN_0010e74e                 svc=1
+  0010e828     FUN_0010e828                 svc=1
+  0010e902     FUN_0010e902                 svc=1
+  0010e9dc     FUN_0010e9dc                 svc=1
+  0010eab6     FUN_0010eab6                 svc=1
+  0010eb90     FUN_0010eb90                 svc=1
+  0010ec6a     FUN_0010ec6a                 svc=1
+  0010ed44     FUN_0010ed44                 svc=1
+  0010ee1e     FUN_0010ee1e                 svc=1
+  0010eef8     FUN_0010eef8                 svc=1
+  0010efd2     FUN_0010efd2                 svc=1
+  0010f0ac     FUN_0010f0ac                 svc=1
+  0010f186     FUN_0010f186                 svc=1
+  0010f260     FUN_0010f260                 svc=1
+  0010f33a     FUN_0010f33a                 svc=1
+  0010f414     FUN_0010f414                 svc=1
+  0010f4ee     FUN_0010f4ee                 svc=1
+  0010f5c8     FUN_0010f5c8                 svc=1
+  0012640c     FUN_0012640c                 svc=1
+  00126534     FUN_00126534                 svc=1
